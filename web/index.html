@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qori — Turismo accesible del Perú</title>
+  <meta name="description" content="Qori hace accesibles los sitios turísticos del Perú para personas con discapacidad. Prototipo: región Cusco." />
+
+  <!-- Tipografía elegante (misma que la app móvil) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Mapa real (Leaflet + OpenStreetMap) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="topbar">
+    <button class="brand" id="brand" aria-label="Qori, ir al inicio">
+      <span class="brand-mark" aria-hidden="true">☀</span>
+      <span class="brand-name">Qori</span>
+    </button>
+    <nav class="topnav" aria-label="Principal">
+      <button class="navlink" data-route="home">Inicio</button>
+      <button class="navlink" data-route="cusco">Sitios</button>
+      <button class="navlink" id="nav-llamar">Línea MINCETUR</button>
+      <a class="btn btn-sm" id="nav-descargar" href="#descargar">Descargar app</a>
+    </nav>
+  </header>
+
+  <main id="main"></main>
+
+  <footer class="site-footer">
+    <p><strong>Qori</strong> — Turismo accesible del Perú · Prototipo región Cusco · Hackathon “Sin Barreras” (MINCETUR)</p>
+    <p class="muted">Los derechos del prototipo corresponden al equipo autor. Fuentes del bot: Wikipedia, MINCETUR, UNESCO, SERNANP.</p>
+  </footer>
+
+  <!-- Widget flotante del bot (femenino) -->
+  <button id="bot-fab" class="bot-fab" aria-label="Abrir asistente Qori">
+    <span aria-hidden="true">💬</span>
+  </button>
+
+  <script src="regiones.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

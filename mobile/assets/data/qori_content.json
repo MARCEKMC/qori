@@ -1,0 +1,176 @@
+{
+  "proximityUUID": "8C0C66A2-8520-4486-B3D9-541FDDAB7F7E",
+  "region": "Cusco",
+  "sitios": [
+    {
+      "id": "piedra_de_los_12_angulos",
+      "major": 1,
+      "nombre": "Piedra de los Doce Ángulos",
+      "resumen": "Un bloque inca de tallado perfecto en la calle Hatun Rumiyoq.",
+      "altitud": "3400 m",
+      "riesgo": false,
+      "lat": -13.51614,
+      "lng": -71.97670,
+      "accesibilidadNivel": "media",
+      "accesibilidad": "Está en un muro a pie de calle, visible y al nivel de la vereda; relativamente accesible. La calle Hatun Rumiyoq es empedrada y angosta, con tránsito de personas.",
+      "subpartes": [
+        {
+          "minor": 1,
+          "nombre": "Piedra de los Doce Ángulos",
+          "fotos": 1,
+          "lat": -13.51614,
+          "lng": -71.97670,
+          "narracion": "Tienes delante un muro inca de piedra verde, la diorita, encajada sin argamasa. En el centro hay un bloque famoso por sus doce ángulos: doce esquinas talladas a mano para calzar con las piedras vecinas de forma perfecta, sin una sola rendija. Si pasaras la mano sentirías cómo cada vértice abraza al bloque siguiente, fría y lisa la cara, vivos los bordes. Fue parte del palacio del inca Roca y hoy es Patrimonio Cultural de la Nación. Es un pequeño milagro de ingeniería que cabe en la palma de una mirada.",
+          "accesibilidad": "A nivel de vereda, al aire libre. Suelo de piedra irregular en la calle. No se debe tocar el muro por conservación."
+        }
+      ]
+    },
+    {
+      "id": "santuario_historico_de_machu_picchu",
+      "major": 2,
+      "nombre": "Santuario Histórico de Machu Picchu",
+      "resumen": "La ciudadela inca entre montañas, Patrimonio de la Humanidad.",
+      "altitud": "2430 m",
+      "riesgo": true,
+      "lat": -13.16306,
+      "lng": -72.54500,
+      "accesibilidadNivel": "baja",
+      "accesibilidad": "Terreno irregular, escalinatas de piedra y desniveles pronunciados. En su mayoría NO es accesible en silla de ruedas. Informar esto con honestidad es parte del servicio.",
+      "subpartes": [
+        {
+          "minor": 1,
+          "nombre": "Intihuatana",
+          "fotos": 19,
+          "lat": -13.16290,
+          "lng": -72.54530,
+          "narracion": "Estás ante el Intihuatana, una piedra tallada sobre la cima sagrada. Su nombre en quechua significa donde se amarra el sol: era un reloj solar. En ciertos amaneceres, el sol proyecta una sombra exacta sobre sus aristas y marca el tiempo y las estaciones. Bajo tus pies, la roca madre fue labrada en ángulos precisos que apuntan a las montañas sagradas, los apus. Aquí el viento sopla limpio y el silencio es enorme; estás en uno de los puntos más altos y venerados de la ciudadela.",
+          "accesibilidad": "Se llega por escalinatas de piedra empinadas. No accesible en silla de ruedas. Ir con acompañante."
+        },
+        {
+          "minor": 2,
+          "nombre": "Intipunku (Puerta del Sol)",
+          "fotos": 15,
+          "lat": -13.17500,
+          "lng": -72.53200,
+          "narracion": "Estás en el Intipunku, la Puerta del Sol, el umbral por donde el Camino Inca entra a Machu Picchu. Quien llega caminando desde lejos cruza aquí su primera vista de la ciudadela, allá abajo, abrazada por las montañas. El aire es delgado y frío; oirás solo el viento y, quizá, el grito lejano de un ave. Por esta portada de piedra entraban los peregrinos del Tahuantinsuyo. Es una caminata exigente de subida, de una a una hora y media, recompensada por el horizonte más amplio del santuario.",
+          "accesibilidad": "Acceso solo por sendero de montaña, largo y empinado. No accesible para movilidad reducida. Caminata de altura exigente."
+        },
+        {
+          "minor": 3,
+          "nombre": "Mirador Principal",
+          "fotos": 48,
+          "lat": -13.16210,
+          "lng": -72.54620,
+          "narracion": "Estás en el mirador principal, la terraza alta desde donde se abarca toda Machu Picchu. Abajo se despliega la ciudadela entera: la zona agrícola con sus andenes escalonados y la zona urbana con templos y plazas, partidas por una larga escalinata. Al fondo se alza el Huayna Picchu, la montaña joven, como un guardián de piedra. El sonido es de viento constante y, en la mañana, de nubes que suben desde el río Urubamba. Es el punto de la fotografía eterna, y para ti, el lugar donde entender de un solo abrazo la forma de la ciudad.",
+          "accesibilidad": "Se accede por terrazas y escalones. Terreno irregular; no accesible en silla de ruedas. Borde de altura: ir con cuidado y acompañante."
+        },
+        {
+          "minor": 4,
+          "nombre": "Roca Sagrada",
+          "fotos": 25,
+          "lat": -13.16150,
+          "lng": -72.54580,
+          "narracion": "Estás frente a la Roca Sagrada, una gran piedra plana levantada como una escultura natural. Su silueta repite, a lo lejos, el perfil de la montaña que tiene detrás: los incas la pusieron aquí para honrar a ese apu, esa montaña-deidad. Es una de las paradas de meditación de la ciudadela, un sitio de calma antes de subir al Huayna Picchu. Mide varios metros de ancho y su cara está pulida por siglos de viento. Quédate un momento: este es un lugar para sentir, más que para mirar.",
+          "accesibilidad": "En una explanada relativamente plana dentro de la ciudadela, pero se llega tras muchas escaleras. Acceso difícil en silla de ruedas."
+        },
+        {
+          "minor": 5,
+          "nombre": "Templo de las Tres Ventanas",
+          "fotos": 25,
+          "lat": -13.16352,
+          "lng": -72.54534,
+          "narracion": "Estás en el Templo de las Tres Ventanas, en la Plaza Sagrada. Tres grandes ventanas trapezoidales se abren en un muro de piedra finísima, mirando hacia el este, hacia el amanecer. Una leyenda inca dice que por tres ventanas salieron los hermanos Ayar, fundadores míticos del pueblo. Cada vano está enmarcado por bloques tan bien tallados que encajan como piezas de un rompecabezas. La luz de la mañana atraviesa las ventanas y cruza el templo; aquí la piedra parece pensada para conversar con el sol.",
+          "accesibilidad": "Acceso por la Plaza Sagrada tras subir escalinatas. Terreno irregular; no accesible en silla de ruedas."
+        },
+        {
+          "minor": 6,
+          "nombre": "Templo del Cóndor",
+          "fotos": 19,
+          "lat": -13.16359,
+          "lng": -72.54454,
+          "narracion": "Estás en el Templo del Cóndor. En el suelo, dos rocas naturales se abren como las alas extendidas de un cóndor en pleno vuelo, y una piedra tallada al frente forma la cabeza y el cuello del ave, con su característico collar blanco. El cóndor era, para los incas, el mensajero del cielo y símbolo de la justicia. Detrás hay cámaras y nichos labrados en la roca. Es un ejemplo asombroso de cómo los incas no imponían formas a la piedra: leían la figura que ya dormía en ella y la despertaban.",
+          "accesibilidad": "Sector bajo de la ciudadela, con pasajes estrechos y escalones. Acceso muy difícil en silla de ruedas."
+        },
+        {
+          "minor": 7,
+          "nombre": "Templo del Sol",
+          "fotos": 16,
+          "lat": -13.16409,
+          "lng": -72.54474,
+          "narracion": "Estás en el Templo del Sol, llamado el Torreón, la única construcción de planta curva de Machu Picchu. Sus muros son la cumbre de la ingeniería inca: bloques pulidos que encajan sin mezcla, suaves como una sola pieza. Una ventana está alineada con exactitud para que, en el solsticio de junio, el primer rayo del sol caiga sobre una roca sagrada en el centro. Debajo hay una cueva forrada de piedra fina, que se cree fue un mausoleo real. Aquí el sol, la piedra y la muerte se daban cita: es el corazón ceremonial de la ciudadela.",
+          "accesibilidad": "Se observa desde la escalinata de la plaza principal; no se ingresa. Entorno de escaleras empinadas, no accesible en silla de ruedas."
+        },
+        {
+          "minor": 8,
+          "nombre": "Templo Principal",
+          "fotos": 10,
+          "lat": -13.16330,
+          "lng": -72.54520,
+          "narracion": "Estás ante el Templo Principal, uno de los edificios mayores de la Plaza Sagrada. Tiene tres muros altos de piedra tallada y un gran altar de roca en la base. Su nombre viene de su tamaño y de la calidad de su construcción, reservada a lo más sagrado. Con el tiempo, el terreno cedió un poco y uno de sus muros se inclinó: una huella honesta del paso de los siglos. Frente a él se reunían, probablemente, las ceremonias más importantes. El espacio es amplio y abierto al cielo, sin techo, como casi todo en Machu Picchu.",
+          "accesibilidad": "En la Plaza Sagrada, tras escalinatas. Suelo irregular; no accesible en silla de ruedas."
+        },
+        {
+          "minor": 9,
+          "nombre": "Terrazas (Andenes)",
+          "fotos": 20,
+          "lat": -13.16450,
+          "lng": -72.54560,
+          "narracion": "Estás entre las terrazas o andenes, las largas escaleras verdes que bajan por la ladera. No son adorno: son ingeniería agrícola. Cada andén tiene capas ocultas de piedra, grava y tierra fértil que drenan la lluvia y evitan que la montaña se deslice. En ellos los incas cultivaban maíz y papa en pleno abismo, creando microclimas según la altura. Bajo tus pies hay siglos de trabajo que aún sostienen la montaña. Al caminar junto a ellos sentirás el desnivel y el rumor del viento subiendo desde el valle del Urubamba.",
+          "accesibilidad": "Los andenes son escalonados por definición; recorrerlos implica subir y bajar mucho. No accesible en silla de ruedas."
+        }
+      ]
+    },
+    {
+      "id": "vinicunca",
+      "major": 3,
+      "nombre": "Vinicunca (Montaña de Siete Colores)",
+      "resumen": "La montaña arcoíris, franjas minerales a más de 5000 metros.",
+      "altitud": "5036 m",
+      "riesgo": true,
+      "lat": -13.87194,
+      "lng": -71.30278,
+      "accesibilidadNivel": "baja",
+      "accesibilidad": "Caminata de altura extrema (más de 5000 m), exigente físicamente. No apta para movilidad reducida ni para personas sensibles a la altura sin preparación. Advertirlo con honestidad.",
+      "subpartes": [
+        {
+          "minor": 1,
+          "nombre": "Vinicunca (Montaña de Siete Colores)",
+          "fotos": 1,
+          "lat": -13.87194,
+          "lng": -71.30278,
+          "narracion": "Estás en Vinicunca, la montaña de siete colores, a más de cinco mil metros de altura. La ladera está pintada en franjas: rosado y rojo por las arcillas de hierro, blanco por la arenisca y la cal, verde por minerales de magnesio, amarillo mostaza por el azufre, pardo por la roca antigua. No es pintura: es la propia tierra, capa sobre capa, levantada por millones de años de geología. Aquí el aire es tan delgado que cada paso cuesta y el corazón late fuerte; el viento es frío y cortante, el sol intenso. Estás en uno de los paisajes más altos y sobrecogedores de los Andes.",
+          "accesibilidad": "Caminata de varios kilómetros a más de 5000 m. Parte del trayecto puede hacerse a caballo. Exigente; consultar con un guía y aclimatarse. La app no reemplaza a un acompañante."
+        }
+      ]
+    },
+    {
+      "id": "catedral_de_cusco",
+      "major": 4,
+      "nombre": "Catedral del Cusco",
+      "resumen": "El gran templo de piedra de la Plaza de Armas, el de mayor accesibilidad.",
+      "altitud": "3400 m",
+      "riesgo": false,
+      "lat": -13.51640,
+      "lng": -71.97810,
+      "accesibilidadNivel": "alta",
+      "accesibilidad": "Como edificio cerrado y mayormente a nivel, es el sitio del piloto con mayor potencial de accesibilidad. Hay algunos escalones en las capillas laterales. La experiencia se vive con voz y tacto, no con la vista.",
+      "subpartes": [
+        {
+          "minor": 1,
+          "nombre": "Catedral del Cusco",
+          "fotos": 1,
+          "lat": -13.51640,
+          "lng": -71.97810,
+          "narracion": "Estás dentro de la Catedral del Cusco, en la Plaza de Armas, a 3400 metros de altura. Es un templo de tres naves construido entre 1560 y 1654 sobre el palacio del inca Wiracocha, con piedra traída de la fortaleza de Sacsayhuamán. El aire es frío y huele a cera e incienso; tus pasos resuenan bajo bóvedas altísimas que cruzan el estilo gótico con el barroco. Dentro se venera al Señor de los Temblores, el patrón del Cusco, de piel oscurecida por el humo de siglos de velas. Cuelgan cientos de lienzos de la Escuela Cusqueña, entre ellos una Última Cena donde Jesús comparte un cuy y chicha. Es una de las cumbres del arte colonial de América.",
+          "accesibilidad": "Edificio mayormente a nivel, transitable. Algunos escalones en capillas. Iluminación tenue: pensado para vivirse con voz y tacto. Mantener un tono de voz bajo."
+        }
+      ]
+    }
+  ],
+  "faqGeneral": [
+    { "p": "hola", "r": "Hola, soy Qori, tu asistente de turismo accesible. Te acompaño en los sitios de Cusco. Dime a qué lugar quieres ir o pregúntame lo que quieras." },
+    { "p": "quien eres", "r": "Soy Qori, una asistente de voz pensada para que personas ciegas puedan vivir y entender los sitios turísticos del Perú. Te describo lo que tienes delante y respondo tus preguntas, también sin internet." },
+    { "p": "que sitios hay", "r": "En este prototipo tienes cuatro sitios de Cusco: la Piedra de los Doce Ángulos, el Santuario de Machu Picchu con sus nueve zonas, la montaña Vinicunca y la Catedral del Cusco. ¿Cuál exploramos?" },
+    { "p": "gracias", "r": "Con mucho gusto. Estoy aquí cuando me necesites. Buen viaje por el Cusco." }
+  ]
+}

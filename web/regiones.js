@@ -1,0 +1,30 @@
+/* Las 25 regiones del Perú + la Provincia Constitucional del Callao.
+   Coordenadas aproximadas del centro de cada región para ubicarlas en el mapa.
+   En este prototipo solo Cusco está activa; el resto se marca "Próximamente". */
+const REGIONES = [
+  { id: "amazonas", nombre: "Amazonas", lat: -5.20, lng: -78.00 },
+  { id: "ancash", nombre: "Áncash", lat: -9.50, lng: -77.60 },
+  { id: "apurimac", nombre: "Apurímac", lat: -14.05, lng: -73.00 },
+  { id: "arequipa", nombre: "Arequipa", lat: -16.00, lng: -72.30 },
+  { id: "ayacucho", nombre: "Ayacucho", lat: -14.00, lng: -74.00 },
+  { id: "cajamarca", nombre: "Cajamarca", lat: -6.50, lng: -78.50 },
+  { id: "callao", nombre: "Callao", lat: -12.05, lng: -77.12 },
+  { id: "cusco", nombre: "Cusco", lat: -13.53, lng: -71.97, activa: true },
+  { id: "huancavelica", nombre: "Huancavelica", lat: -13.00, lng: -75.00 },
+  { id: "huanuco", nombre: "Huánuco", lat: -9.50, lng: -76.00 },
+  { id: "ica", nombre: "Ica", lat: -14.30, lng: -75.55 },
+  { id: "junin", nombre: "Junín", lat: -11.50, lng: -75.00 },
+  { id: "lalibertad", nombre: "La Libertad", lat: -8.00, lng: -78.40 },
+  { id: "lambayeque", nombre: "Lambayeque", lat: -6.50, lng: -79.80 },
+  { id: "lima", nombre: "Lima", lat: -11.80, lng: -76.80 },
+  { id: "loreto", nombre: "Loreto", lat: -4.00, lng: -74.50 },
+  { id: "madrededios", nombre: "Madre de Dios", lat: -12.00, lng: -70.50 },
+  { id: "moquegua", nombre: "Moquegua", lat: -17.00, lng: -70.80 },
+  { id: "pasco", nombre: "Pasco", lat: -10.50, lng: -75.50 },
+  { id: "piura", nombre: "Piura", lat: -5.20, lng: -80.20 },
+  { id: "puno", nombre: "Puno", lat: -15.00, lng: -70.00 },
+  { id: "sanmartin", nombre: "San Martín", lat: -7.00, lng: -76.70 },
+  { id: "tacna", nombre: "Tacna", lat: -17.70, lng: -70.30 },
+  { id: "tumbes", nombre: "Tumbes", lat: -3.80, lng: -80.45 },
+  { id: "ucayali", nombre: "Ucayali", lat: -9.50, lng: -73.50 },
+];

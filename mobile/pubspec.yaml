@@ -1,0 +1,36 @@
+name: qori
+description: "Qori — Turismo accesible del Perú. App móvil screen-reader-first para personas ciegas."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:      # idioma español para TalkBack/VoiceOver
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1        # tipografía elegante (Fraunces + Manrope)
+  flutter_tts: ^4.2.0         # voz en el dispositivo (TTS), es-PE femenina
+  shared_preferences: ^2.3.2  # preferencias de accesibilidad
+  http: ^1.2.2                # puerta online del bot (GPT-4o-mini)
+  flutter_blue_plus: ^1.32.12 # escaneo BLE: detecta los beacons iBeacon (ESP32)
+  permission_handler: ^11.3.1 # permisos de Bluetooth y ubicación en runtime
+  geolocator: ^13.0.1         # ubicación GPS para el mapa "dónde estás"
+  vibration: ^3.1.3           # vibración firme y real al llegar a una zona
+  speech_to_text: ^7.0.0      # hablarle al bot por voz (reconocimiento de voz)
+  flutter_map: ^7.0.2         # mapa real (tiles OpenStreetMap)
+  latlong2: ^0.9.1            # coordenadas para flutter_map
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/qori_content.json
+    - assets/data/corpus.json
